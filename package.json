@@ -1,0 +1,27 @@
+{
+  "name": "daydream-postcards",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Three illustrated themes for Antigravity App with an offline preview and an independent palette pack.",
+  "license": "SEE LICENSE IN LICENSING.md",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.cjs && node scripts/python.cjs scripts/package.py",
+    "colors": "node scripts/python.cjs scripts/package.py --colors-only",
+    "test": "npm run build && node scripts/python.cjs -m unittest discover -s tests && node --test tests/integrity.test.cjs",
+    "test:visual": "npm run build && npm run test:rendered",
+    "test:rendered": "node tests/visual.cjs && node tests/contrast.cjs",
+    "docs:images": "npm run build && node scripts/screenshots.cjs",
+    "format": "prettier --write src preview scripts/*.cjs tests/*.cjs package.json",
+    "format:check": "prettier --check src preview scripts/*.cjs tests/*.cjs package.json"
+  },
+  "devDependencies": {
+    "lucide": "1.8.0",
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0",
+    "sharp": "0.35.5",
+    "prettier": "3.10.3"
+  }
+}

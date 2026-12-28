@@ -1,0 +1,31 @@
+name: 显示或构建问题
+description: 反馈遮挡、安装或构建故障
+body:
+  - type: dropdown
+    id: surface
+    attributes:
+      label: 问题出现在哪里？
+      options:
+        - Antigravity App
+        - 离线 HTML 预览
+        - 构建或测试
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 操作系统、应用或浏览器版本、主题包版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现方式和预期效果
+      description: 显示问题请写明预设、首页或对话、窗口尺寸、缩放、侧栏状态。构建问题请附命令和报错。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图或日志（选填）
+      description: 优先使用离线预览的虚构对话，遮掉账号、项目路径、对话和密钥。

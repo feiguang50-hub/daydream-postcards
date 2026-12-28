@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="走神 · 非官方主题预览。Gemini 娘原设 ZipZipPipe《AI娘化》（Pixiv 148186519），插画仅限署名非商业使用。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>走神 · Gemini 娘 · Antigravity 主题预览</title>
+<link rel="icon" href="__ICON__">
+<style>__CSS__</style>
+</head>
+<body>
+<!--__LICENSE__-->
+__SPRITE__
+<div id="viewer" data-theme="rain" data-view="home">
+  <section class="app" aria-label="Antigravity 桌面端界面模拟，不连接真实应用">
+    <div class="window">
+      <div class="os-left"><img class="agy" src="__ICON__" alt="">@{ChevronDown:10}
+        <button class="panel-button" title="切换侧栏" aria-label="切换侧栏" data-action="side">@{PanelLeft:16}</button>
+        <span class="nav-icons">@{ArrowLeft:16} <span class="ghost">@{ArrowRight:16}</span> @{Search:16}</span>
+      </div>
+      <div id="topic"></div>
+      <select id="threads" aria-label="选择示例对话"></select>
+      <div class="os-right" aria-hidden="true">@{EllipsisVertical:16} @{PanelRight:16}<span class="os-controls">@{Minus:14} @{Square:12} @{X:14}</span></div>
+    </div>
+    <div class="shell">
+      <aside>
+        <button class="new" data-action="home">@{Plus:16}新对话</button>
+        <div class="side-row">@{Clock:15}自动化</div>
+        <div class="side-row">@{BriefcaseBusiness:15}自定义</div>
+        <div class="list-title">工作区<span>@{ListFilter:14} @{FolderPlus:15}</span></div>
+        <div class="list-title">对话<span>@{Plus:15}</span></div>
+        <div id="history"></div>
+        <div class="side-row settings">@{Settings:15}设置</div>
+      </aside>
+      <main>
+        <div class="papers" aria-hidden="true">
+          <img class="paper home-art" alt="">
+          <img class="paper chat-art" alt="">
+          <img class="column" alt="">
+        </div>
+        <div class="home">
+          <div class="greeting">欢迎回来。您想从哪里继续？</div>
+        </div>
+        <div class="reading" tabindex="0" aria-label="示例对话">
+          <article></article>
+        </div>
+        <div class="composer" aria-label="输入区外观示意">
+          <div class="workspace"><span>@{Monitor:14}此计算机 @{ChevronDown:12}</span><span>无项目 @{ChevronDown:12}</span></div>
+          <div class="field">
+            <div class="prompt">随时提问，@ 可提及，/ 可执行操作</div>
+            <div class="tools">
+              <span>@{Plus:16}</span>
+              <span class="model">@{Sparkles:15}示例模型 @{ChevronDown:12}</span>
+              <span class="review">@{LockKeyhole:13}请求审查 @{ChevronDown:12}</span>
+              <span class="mic">@{Mic:15}</span>
+              <span class="send">@{AudioLines:16}</span>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </section>
+  <div class="gallery" aria-label="完整壁纸"><img alt="所选预设的完整插画"><small class="art-credit">原设 ZipZipPipe · 非商用</small><button class="format" type="button" hidden data-action="format">看全景</button></div>
+  <nav class="toolbar" aria-label="主题预览控制">
+    <div class="brand"><img src="__ICON__" alt=""><span>走神 · Gemini 娘</span><span class="subtitle">原设 ZipZipPipe · 非商用</span></div>
+    <div class="switches">
+      <div class="group editions" role="group" aria-label="主题">
+        <button data-action="doze" title="走神 · 没睡 (1)">@{Sun:16}没睡</button>
+        <button data-action="rain" title="走神 · 末班车 (2)">@{TrainFront:17}末班车</button>
+        <button data-action="flip" title="走神 · 失重 (3)">@{Orbit:17}失重</button>
+      </div>
+      <div class="group" role="group" aria-label="页面">
+        <button data-action="home" title="首页 (H)">@{House:16}首页</button>
+        <button data-action="chat" title="对话 (C)">@{MessageSquare:16}对话</button>
+      </div>
+    </div>
+    <div class="more">
+      <button data-action="gallery" title="仅看壁纸 (W)">@{Image:17}<span>看原画</span></button>
+      <button data-action="full" title="全屏预览 (F)" aria-label="全屏预览">@{Maximize:17}</button>
+    </div>
+    <span class="sr" id="notice" aria-live="polite"></span>
+  </nav>
+</div>
+<script>const presets=__DATA__;</script>
+<script>__JS__</script>
+</body>
+</html>
