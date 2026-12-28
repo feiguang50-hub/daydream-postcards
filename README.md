@@ -1,6 +1,6 @@
 # 走神 · Daydream Postcards
 
-[English](README.en.md)　·　[安装与还原](docs/INSTALL.md)　·　[参与改进](CONTRIBUTING.md)　·　[许可与署名](LICENSING.md)
+**[下载最新版](https://github.com/feiguang50-hub/daydream-postcards/releases/latest)**　·　[English](README.en.md)　·　[安装与还原](docs/INSTALL.md)　·　[参与改进](CONTRIBUTING.md)　·　[许可与署名](LICENSING.md)
 
 [![末班车全景。雨落在远山和小站之间，她靠在车窗边，玻璃上有只手指画的猫。](docs/images/panorama.webp)](docs/images/rain-home.webp)
 
@@ -24,14 +24,14 @@
 
 ## 直接用
 
-如果你拿到的是发布附件，按需选文件。若只有源码，按下节构建。GitHub 自动生成的 Source code ZIP 是源码快照，不能直接当成插件安装。
+点击表中的文件名即可下载，也可以查看[全部版本](https://github.com/feiguang50-hub/daydream-postcards/releases)。GitHub 自动生成的 Source code ZIP 是源码快照，不能直接当成插件安装。
 
 | 文件 | 用途 |
 | --- | --- |
-| `index.html` | 双击即可离线看三套主题，无需安装或登录 |
-| `daydream-postcards.zip` | 三套主题、九幅插画，附署名及使用条件 |
-| `daydream-colors.zip` | 同一套颜色和代码高亮，无插画，MIT |
-| `SHA256SUMS` | 核对上述文件的 SHA-256 |
+| [`index.html`](https://github.com/feiguang50-hub/daydream-postcards/releases/latest/download/index.html) | 双击即可离线看三套主题，无需安装或登录 |
+| [`daydream-postcards.zip`](https://github.com/feiguang50-hub/daydream-postcards/releases/latest/download/daydream-postcards.zip) | 三套主题、九幅插画，附署名及使用条件 |
+| [`daydream-colors.zip`](https://github.com/feiguang50-hub/daydream-postcards/releases/latest/download/daydream-colors.zip) | 同一套颜色和代码高亮，无插画，MIT |
+| [`SHA256SUMS`](https://github.com/feiguang50-hub/daydream-postcards/releases/latest/download/SHA256SUMS) | 核对上述文件的 SHA-256 |
 
 安装需要 [Antigravity App 桌面版 2.42.0 或更新版本](https://antigravity.google/docs/themes/)。将 ZIP 里的插件文件夹解压到 `~/.gemini/config/plugins/`，Windows 对应 `%USERPROFILE%\.gemini\config\plugins\`。在 **Plugins → Installed** 启用后，选 **Themes → Apply**。旧包名为 `gemini-daydream`，迁移和还原见[安装说明](docs/INSTALL.md)。
 
@@ -57,6 +57,8 @@ python scripts/package.py --colors-only
 从 [palettes.json](src/palettes.json) 改颜色，从 [render.cjs](src/render.cjs) 调构图。每个预设分首页、对话和阅读栏三层。聊天区窄于 920 像素时会收起部分装饰，给正文留空间。更详细的尺寸、测试与发布步骤见[开发指南](CONTRIBUTING.md)。
 
 ## 验证边界
+
+[![Build and verify](https://github.com/feiguang50-hub/daydream-postcards/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/feiguang50-hub/daydream-postcards/actions/workflows/check.yml)
 
 `npm test` 检查归档、资源、预览一致性和纯配色构建。`npm run test:visual` 通过 Playwright 在离线页面检查 40 种窗口尺寸下的六个页面，并对 18 种面板尺寸的文字背景采样。前者需要先安装依赖，后者还需要 Chromium 或 Chrome。
 
